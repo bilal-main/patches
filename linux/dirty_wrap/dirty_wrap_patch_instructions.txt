@@ -1,0 +1,8 @@
+run the patch using:
+chmod +x dirtywrappatch.sh
+./dirtywrappatch.sh
+if you wanted to try the vulnerability the code is provided along the patch.
+the patch worked on mint linux ~2026 nearly at latest update.
+other distro's may have diffirent patches.
+ONLY USE ON AUTHORIZED DEVICES, I AM NOT RESPONSIBLE FOR ANY LOSSES
+ALL RIGHTS RESERVED TO THE RESEARCHER WHO DISCOVERED THE VULNERABILITY.
